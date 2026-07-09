@@ -1,0 +1,909 @@
+[
+  {
+    "nome": "TALOS_CAFE_PADARIA",
+    "qid": "7f6f492a-d1c2-4f9b-b068-99cdc5d70704",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 37,
+    "condicoes": [
+      [
+        [
+          "CAFE",
+          "CAFES",
+          "CAFÉ",
+          "CAFÉS"
+        ],
+        [
+          "PADARIA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_VINHOS_CHOCOLATES",
+    "qid": "b3dc9e16-0025-486d-add7-24ff0382c494",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 2,
+    "condicoes": [
+      [
+        [
+          "VINHOS",
+          "VINHO"
+        ],
+        [
+          "CHOCOLATE",
+          "CHOCOLATES",
+          "PASCOA",
+          "PÁSCOA",
+          "BOMBONIER",
+          "BOMBONIERE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_VINHOS_QUEIJOS",
+    "qid": "19af5610-471f-49cd-9d55-cb392666f686",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 3,
+    "condicoes": [
+      [
+        [
+          "VINHOS",
+          "VINHO"
+        ],
+        [
+          "QUEIJOS",
+          "QUEIJO"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_FLV_SAUDABILIDADE",
+    "qid": "0e4c4529-3005-4e86-ae39-7e64f1359d9e",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 4,
+    "condicoes": [
+      [
+        [
+          "FLV"
+        ],
+        [
+          "SAUDABILIDADE",
+          "SAUDÁVEL",
+          "SAUDAVEL",
+          "FITNESS",
+          "LACTEOS",
+          "LÁCTEOS",
+          "PROTEICOS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_MERCEARIA_BEBIDAS",
+    "qid": "4b6498f7-f49a-4813-87f0-11d34274eee1",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 5,
+    "condicoes": [
+      [
+        [
+          "MERCEARIA"
+        ],
+        [
+          "BEBIDAS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_MERCEARIA_FLV",
+    "qid": "e9bbc436-4c96-4cc3-b8bb-ee0fd3e149cb",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 6,
+    "condicoes": [
+      [
+        [
+          "MERCEARIA"
+        ],
+        [
+          "FLV"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_MERCEARIA_AÇOUGUE",
+    "qid": "fa746818-ac39-4253-ba2c-4520d42758fd",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 7,
+    "condicoes": [
+      [
+        [
+          "MERCEARIA"
+        ],
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_MERCEARIA_LATICINIOS",
+    "qid": "33714dd8-e6db-493f-92eb-9b10021c0fd0",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 8,
+    "condicoes": [
+      [
+        [
+          "MERCEARIA"
+        ],
+        [
+          "LATICINIOS",
+          "LATICÍNIOS",
+          "LATICIONIOS",
+          "FRIOS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_LATICINIOS_BOMBONIER",
+    "qid": "bba76743-5608-41c6-845d-f95c2a2139f3",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 9,
+    "condicoes": [
+      [
+        [
+          "LATICINIOS",
+          "LATICÍNIOS",
+          "LATICIONIOS",
+          "FRIOS"
+        ],
+        [
+          "CHOCOLATE",
+          "CHOCOLATES",
+          "PASCOA",
+          "PÁSCOA",
+          "BOMBONIER",
+          "BOMBONIERE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_BOMBONIER_SORVETE",
+    "qid": "9570e610-e183-4474-9c64-ba76bff6c681",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 10,
+    "condicoes": [
+      [
+        [
+          "CHOCOLATE",
+          "CHOCOLATES",
+          "PASCOA",
+          "PÁSCOA",
+          "BOMBONIER",
+          "BOMBONIERE"
+        ],
+        [
+          "SORVETE",
+          "SORVETES"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_PADARIA_LANCHONETE",
+    "qid": "09011172-fd1e-4149-aca3-a7f5af95543a",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 11,
+    "condicoes": [
+      [
+        [
+          "PADARIA"
+        ],
+        [
+          "LANCHONETE",
+          "LANCHONETES",
+          "FOOD STATION",
+          "FOOD STATIONS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_AÇOUGUE_PADARIA",
+    "qid": "5d43e7a9-b3a4-4aac-a6e9-983fcefc85ff",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 12,
+    "condicoes": [
+      [
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ],
+        [
+          "PADARIA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_AÇOUGUE_FLV",
+    "qid": "51f736e6-e96a-4fec-96ac-f5fcecc4193f",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 13,
+    "condicoes": [
+      [
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ],
+        [
+          "FLV"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_AÇOUGUE_SAUDABILIDADE",
+    "qid": "184318d5-84ba-4032-9990-43b43f4ce3e3",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 14,
+    "condicoes": [
+      [
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ],
+        [
+          "SAUDABILIDADE",
+          "SAUDÁVEL",
+          "SAUDAVEL",
+          "FITNESS",
+          "LACTEOS",
+          "LÁCTEOS",
+          "PROTEICOS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_AÇOUGUE_BEBIDAS_FRIOS",
+    "qid": "db10547c-b890-4d6e-b433-d6952a5a47cd",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 15,
+    "condicoes": [
+      [
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ],
+        [
+          "BEBIDAS"
+        ],
+        [
+          "LATICINIOS",
+          "LATICÍNIOS",
+          "LATICIONIOS",
+          "FRIOS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_KIT_FUTEBOL",
+    "qid": "a7f668d5-7fdd-449a-adb0-9c096007131c",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 16,
+    "condicoes": [
+      [
+        [
+          "KIT FUTEBOL"
+        ]
+      ],
+      [
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ],
+        [
+          "BEBIDAS"
+        ],
+        [
+          "SALGADINHOS",
+          "SALGADINHO"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_PETISCOS",
+    "qid": "81f689c2-c31e-4385-aad5-8be026b7261f",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 17,
+    "condicoes": [
+      [
+        [
+          "PETISCOS",
+          "PETISCO"
+        ]
+      ],
+      [
+        [
+          "CONVENIÊNCIA",
+          "CONVENIENCIA"
+        ],
+        [
+          "SALGADINHOS",
+          "SALGADINHO"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_AÇOGUE_BEBIDAS_ALCOOLICAS",
+    "qid": "66ff5eb5-5bb1-4b37-9fc8-baf2ee06ed8a",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 18,
+    "condicoes": [
+      [
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ],
+        [
+          "BEBIDAS ALCOOLICAS",
+          "BEBIDAS ALCOÓLICAS",
+          "BEBIDA ALCOÓLICA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_AÇOUGUE_PEIXARIA",
+    "qid": "59cf7d33-f2ba-4147-9249-f48efb3540de",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 19,
+    "condicoes": [
+      [
+        [
+          "AÇOUGUE",
+          "ACOUGUE",
+          "CARNE"
+        ],
+        [
+          "PEIXARIA",
+          "PEIXE",
+          "PEIXES"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_PEIXARIA_BEBIDAS_ALCOOLICAS",
+    "qid": "0e69a783-d44f-4ec9-97a8-9bf9f68f8e7e",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 20,
+    "condicoes": [
+      [
+        [
+          "PEIXARIA",
+          "PEIXE",
+          "PEIXES"
+        ],
+        [
+          "BEBIDAS ALCOOLICAS",
+          "BEBIDAS ALCOÓLICAS",
+          "BEBIDA ALCOÓLICA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_PERFUMARIA_CHOCOLATE",
+    "qid": "8e6b8360-4088-4e07-88f8-774f9b0c3138",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 21,
+    "condicoes": [
+      [
+        [
+          "PERFUMARIA"
+        ],
+        [
+          "CHOCOLATE",
+          "CHOCOLATES",
+          "PASCOA",
+          "PÁSCOA",
+          "BOMBONIER",
+          "BOMBONIERE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_PERFUMARIA_LIMPEZA",
+    "qid": "f267b739-fbea-49ec-8413-2f5474f82ae2",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 22,
+    "condicoes": [
+      [
+        [
+          "PERFUMARIA"
+        ],
+        [
+          "LIMPEZA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_KIT_NAMORADOS",
+    "qid": "765c0e12-f21c-4ea0-8051-064b0ba9bc91",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 23,
+    "condicoes": [
+      [
+        [
+          "KIT NAMORADOS"
+        ]
+      ],
+      [
+        [
+          "FLORICULTURA"
+        ],
+        [
+          "ADEGA"
+        ],
+        [
+          "CHOCOLATE",
+          "CHOCOLATES",
+          "PASCOA",
+          "PÁSCOA",
+          "BOMBONIER",
+          "BOMBONIERE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_ADEGA_IMPORTADOS",
+    "qid": "3ff64b9c-2e9a-475f-8e41-7b1ab63dbfac",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 24,
+    "condicoes": [
+      [
+        [
+          "ADEGA"
+        ],
+        [
+          "IMPORTADOS",
+          "IMPORTADO"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_PERFUMARIA",
+    "qid": "25d574f0-ed7f-4b49-acab-b17955125b74",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 25,
+    "condicoes": [
+      [
+        [
+          "PERFUMARIA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_BEBIDAS_ALCOOLICAS",
+    "qid": "75581808-1d8c-49a5-af94-16656677892e",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 26,
+    "condicoes": [
+      [
+        [
+          "BEBIDAS ALCOOLICAS",
+          "BEBIDAS ALCOÓLICAS",
+          "BEBIDA ALCOÓLICA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_ADEGA",
+    "qid": "5b2d202c-71df-4c34-ae54-d5daf0523446",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 27,
+    "condicoes": [
+      [
+        [
+          "ADEGA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_CONFEITARIA",
+    "qid": "d2df4b18-30d5-4917-8d60-af4564490134",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 28,
+    "condicoes": [
+      [
+        [
+          "CONFEITARIA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_BAZAR_ELETRO",
+    "qid": "7334927c-dee5-47a6-9917-48b1111620fa",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 29,
+    "condicoes": [
+      [
+        [
+          "BAZAR",
+          "ELETRO"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_FLV",
+    "qid": "169b3329-de69-4ff8-962a-334898e6fab7",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 30,
+    "condicoes": [
+      [
+        [
+          "FLV"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_FRALDAS",
+    "qid": "889db1d4-329d-410d-b08f-c849c9352f07",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 31,
+    "condicoes": [
+      [
+        [
+          "FRALDAS",
+          "FRALDA",
+          "FRAUDAS",
+          "FRAUDA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_INFANTIL",
+    "qid": "a2348c8f-990b-4e8d-9e97-1edf51b46a93",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 32,
+    "condicoes": [
+      [
+        [
+          "INFANTIL"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_SAUDAVEL",
+    "qid": "d0e85d0f-c1b1-4f30-b10f-7b267fead1ba",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 33,
+    "condicoes": [
+      [
+        [
+          "SAUDABILIDADE",
+          "SAUDÁVEL",
+          "SAUDAVEL",
+          "FITNESS",
+          "LACTEOS",
+          "LÁCTEOS",
+          "PROTEICOS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_CHOCOLATE",
+    "qid": "398836e1-d06c-4666-b82b-73262902f63a",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 34,
+    "condicoes": [
+      [
+        [
+          "CHOCOLATE",
+          "CHOCOLATES",
+          "PASCOA",
+          "PÁSCOA",
+          "BOMBONIER",
+          "BOMBONIERE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_CAFETEIRA",
+    "qid": "139076f0-76f6-4e17-9251-c5c3f951e208",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 35,
+    "condicoes": [
+      [
+        [
+          "CAFETEIRA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_CAFE",
+    "qid": "4319be67-6a99-4ad3-bc70-f17e6a7cb4ec",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 36,
+    "condicoes": [
+      [
+        [
+          "CAFÉ",
+          "CAFE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_MERENDEIRA",
+    "qid": "50c49c0e-c90e-4451-92f9-cedc961586dd",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 37,
+    "condicoes": [
+      [
+        [
+          "MERENDEIRA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_COMIDA_CONGELADA",
+    "qid": "81450ab5-ea4c-4e4a-841f-21e6841b0363",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 38,
+    "condicoes": [
+      [
+        [
+          "COMIDA CONGELADA",
+          "CONGELADOS",
+          "CONGELADO",
+          "CONGELADA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_PET_SHOP",
+    "qid": "4eaa3331-d4ea-4433-8a8a-751e3b70ec03",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 39,
+    "condicoes": [
+      [
+        [
+          "PET"
+        ]
+      ]
+    ],
+    "excluir": [
+      "PETISCOS",
+      "PETISCO"
+    ]
+  },
+  {
+    "nome": "TALOS_TERMICOS",
+    "qid": "c85e107a-9963-4c72-b764-35c00ec7386c",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 40,
+    "condicoes": [
+      [
+        [
+          "COPOS TERMICOS",
+          "GARRAFAS TERMICAS"
+        ]
+      ],
+      [
+        [
+          "BEBIDAS ALCOOLICAS",
+          "BEBIDAS ALCOÓLICAS",
+          "BEBIDA ALCOÓLICA"
+        ],
+        [
+          "SAUDABILIDADE"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_FRIOS_FLV",
+    "qid": "5b4a01e5-bee6-40d8-bb4e-4db85838005c",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 41,
+    "condicoes": [
+      [
+        [
+          "FRIOS"
+        ],
+        [
+          "FLV"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_FRIOS_PEIXARIA",
+    "qid": "41cf1bc9-c991-4e69-a95f-69ee6d5eae6a",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 42,
+    "condicoes": [
+      [
+        [
+          "FRIOS"
+        ],
+        [
+          "PEIXARIA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_MANHÃ",
+    "qid": "cc326d59-61b6-483e-aa55-8b02910b98c1",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 1,
+    "condicoes": [
+      [
+        [
+          "PADARIA"
+        ],
+        [
+          "LANCHONETE"
+        ],
+        [
+          "MATINAL",
+          "MATINAIS"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_LIMPEZA_MERCEARIA",
+    "qid": "0c3fe7ca-08df-4152-aed2-607215f1eab0",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 21,
+    "condicoes": [
+      [
+        [
+          "LIMPEZA"
+        ],
+        [
+          "MERCEARIA"
+        ]
+      ]
+    ],
+    "excluir": []
+  },
+  {
+    "nome": "TALOS_TRANSFORMADORES",
+    "qid": "a249e644-e783-406c-91b0-d735a382dc4a",
+    "descricao": "",
+    "ativo": true,
+    "prioridade": 43,
+    "condicoes": [
+      [
+        [
+          "PRODUTOS TRANSFORMADORES"
+        ]
+      ]
+    ],
+    "excluir": []
+  }
+]

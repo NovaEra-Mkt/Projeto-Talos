@@ -1,0 +1,81 @@
+# ─── Credenciais e tokens — NUNCA versionar ───────────────────────────────────
+*.env
+.env
+.env.*
+token.txt
+*_token.txt
+secrets.*
+credentials.*
+
+# ─── Saídas geradas pelo TALOS ────────────────────────────────────────────────
+# Bases exportadas (arquivos de campanha) — contêm telefone de cliente, NUNCA versionar
+*.xlsx
+*.csv
+campanhas/
+output/
+bases/
+
+# ─── Dados operacionais / gerados em runtime — NUNCA versionar ────────────────
+# frequencia.db contém telefone de cliente real (log de disparos — LGPD).
+# talos_app_history.json é o histórico de execuções REAIS (campanhas do Monday).
+# Ambos são recriados automaticamente pelo Hermes na primeira execução.
+frequencia.db
+frequencia.db-wal
+frequencia.db-shm
+frequencia.db-journal
+talos_app_history.json
+setup_status.json
+
+# Screenshots de debug (CMS/eMercado) — podem mostrar dados reais de campanha na tela
+screenshots/
+cms_*.png
+sms_*.png
+
+# Dumps de diagnóstico do Qlik (--dump) — estrutura interna do modelo de dados
+qlik_dump_*.txt
+
+# Relatórios/contexto internos datados (não são documentação de referência)
+RELATORIO_EXECUCAO_TALOS_*.md
+CONTEXTO_TALOS_COWORK.md
+
+# ─── Cache do Chrome / Selenium ───────────────────────────────────────────────
+ChromeDebug/
+chromedriver*
+geckodriver*
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ─── Ambientes virtuais ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ─── IDEs e editores ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Arquivos temporários ─────────────────────────────────────────────────────
+*.tmp
+*.bak
+*.orig
